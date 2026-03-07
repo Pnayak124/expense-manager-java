@@ -64,7 +64,7 @@ CREATE TABLE expenses (
 1. Clone the repository
 
 ```
-git clone https://github.com/pawan-nayak/expense-manager-java.git
+git clone https://github.com/PawanNayak1916/expense-manager-java.git
 ```
 
 2. Open the project in any Java IDE (IntelliJ IDEA / Eclipse / VS Code)
