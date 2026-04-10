@@ -9,7 +9,6 @@ public class DBConnection {
             "jdbc:mysql://localhost:3306/expense_manager";
     private static final String USER = "root";
     private static final String PASSWORD = "Pawan@1916";
-
     public static Connection getConnection() {
         try {
             Class.forName("com.mysql.cj.jdbc.Driver");

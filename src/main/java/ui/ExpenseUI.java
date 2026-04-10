@@ -45,10 +45,6 @@ public class ExpenseUI {
         scrollPane.setBounds(30, 390, 380, 100);
         frame.add(scrollPane);
 
-
-
-
-
         JLabel nameLabel = new JLabel("paid by");
         nameLabel.setBounds(30,30,80,25);
         frame.add(nameLabel);
@@ -74,7 +70,6 @@ public class ExpenseUI {
         JTextField amountField = new JTextField();
         amountField.setBounds(120, 110, 200, 25);
         frame.add(amountField);
-
 
         // From Date
         JLabel fromDateLabel = new JLabel("From Date (YYYY-MM-DD):");
@@ -157,8 +152,6 @@ public class ExpenseUI {
             }
         });
 
-
-
         //button click logic
         addButton.addActionListener(e -> {
 
@@ -170,7 +163,6 @@ public class ExpenseUI {
 
             String currentDate = java.time.LocalDate.now().toString();
             Expense expense = new Expense(name, product, amount, currentDate);
-
 
             dao.ExpenseDAO.addExpense(expense);
 
@@ -268,9 +260,6 @@ public class ExpenseUI {
 
             JOptionPane.showMessageDialog(frame, "Expense deleted successfully!");
         });
-
-
-
 
         frame.setVisible(true);
     }

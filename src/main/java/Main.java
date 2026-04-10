@@ -1,16 +1,11 @@
 import db.DBConnection;
 import model.Expense;
-
-
 import java.util.ArrayList;
 import java.util.HashMap;
 
 public class Main{
     public static void main(String[] args) {
-
-
-
-        int numberOfFriends = 3;
+int numberOfFriends = 3;
 
         ArrayList<Expense> expenses = new ArrayList<>();
 
@@ -33,7 +28,6 @@ public class Main{
             String name = e.getPaidBy();
             spendMap.put(name, spendMap.getOrDefault(name, 0.0) + e.getAmount());
         }
-
 
         HashMap<String, Double> receivers = new HashMap<>();
         HashMap<String, Double> payers = new HashMap<>();
@@ -77,7 +71,6 @@ public class Main{
                 receivers.put(receiver, receiveAmount - transfer);
             }
         }
-
 
     }
 }

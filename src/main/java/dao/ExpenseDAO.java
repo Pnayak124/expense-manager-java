@@ -11,7 +11,6 @@ import java.util.ArrayList;
 
 public class ExpenseDAO {
 
-
     public static void addExpense(Expense e) {
         String sql = "INSERT INTO expenses(paid_by, product, amount, expense_date) VALUES (?, ?, ?, ?)";
 
@@ -47,8 +46,6 @@ public class ExpenseDAO {
             ex.printStackTrace();
         }
     }
-
-
 
     public static ArrayList<Expense> getAllExpenses() {
         ArrayList<Expense> list = new ArrayList<>();
@@ -102,7 +99,4 @@ public class ExpenseDAO {
 
         return list;
     }
-
-
-
 }
